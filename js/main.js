@@ -58,6 +58,18 @@
 
 	var projects = [
 		{
+			"title": "LumisReach",
+			"subtitle": "AI Voice Agent Platform",
+			"details": [
+				"AI voice agents that answer, qualify, and book customer calls around the clock",
+				"Handles both inbound reception and outbound lead calls",
+				"Integrates with calendars and CRMs, with a REST API and MCP server"
+			],
+			"appURL": "https://www.lumisreach.com",
+			"iconType": "icon-lumisreach",
+			"imageLinks": ["pImg/lumisreach1.png"]
+		}, 
+		{
 			"title": "AskDonna",
 			"subtitle": "Personal advice, anonymously",
 			"details": [

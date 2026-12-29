@@ -262,3 +262,16 @@ footer {
   	height: 100px;
   	width: auto;
 }
+
+
+/* Wrap project cards in even rows regardless of card height */
+.dashlet-row {
+	display: flex;
+	flex-wrap: wrap;
+	align-items: flex-start;
+}
+
+.dashlet-row:before,
+.dashlet-row:after {
+	display: none;
+}
